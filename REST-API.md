@@ -32,6 +32,15 @@ _must be either of these two_
 * **limit**=[numeric] - set the limit of results returned (minimal is 5)
 * **neg**=[boolean] - apply negation to the submitted concept (i.e., true or false)
 
+**Response**
+
+application/json
+`{
+  "href": "url to document",
+  "id": 123456,
+  "patientId": 4566546
+}`
+
 **Examples**
 
 * Performs a concept search within the coded document for Epithelial ovarian cancer (CUI C0677886)

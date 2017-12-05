@@ -1,0 +1,3 @@
+Welcome to the TCRN wiki!
+
+The TIES Cancer Research Network (TCRN) is a federated tissue and data sharing network that enables researchers to identify cases, access data and request tissue/materials from one or more network partners.

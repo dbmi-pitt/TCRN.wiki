@@ -2,4 +2,4 @@
 
 **This is currently under construction due to migration from SourceForge**
 
-[REST API](api)
+[REST API](rest-api)

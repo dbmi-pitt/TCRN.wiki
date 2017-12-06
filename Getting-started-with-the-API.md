@@ -18,7 +18,7 @@ Once generated, send the JWT in the Authorization header using the Bearer schema
 
 ### Using JavaScript with JWT
 
-To generate a JSON Web Token for TIES, use the [jsrsasign](https://kjur.github.com/jsrsasign) (RSA-Sign JavaScript Library) is an opensource free cryptography library supporting RSA/RSAPSS/ECDSA/DSA signing/validation, ASN.1, PKCS#1/5/8 private/public key, X.509 certificate, CRL, OCSP, CMS SignedData, TimeStamp, CAdES JSON Web Signature/Token in pure JavaScript. 
+To generate a JSON Web Token for TIES, you can use the [jsrsasign](https://kjur.github.com/jsrsasign) (RSA-Sign JavaScript Library) is an opensource free cryptography library supporting RSA/RSAPSS/ECDSA/DSA signing/validation, ASN.1, PKCS#1/5/8 private/public key, X.509 certificate, CRL, OCSP, CMS SignedData, TimeStamp, CAdES JSON Web Signature/Token in pure JavaScript. 
 ```
     // Include the jsrasign javascript library
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jsrsasign/8.0.4/jsrsasign-all-min.js"></script>

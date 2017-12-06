@@ -1,15 +1,17 @@
 # TIES REST API
 
-Provides the ability to search using controlled vocabularies, and retrieve associated unique participant and sample identifiers, as well as annotated clinical text.  The following REST resources are available:
+Provides the ability to search using controlled vocabularies (i.e., NCIT) using our local repository for concept searching. It also provides intelligent clinical data search for reports proceed using NLP, the associated unique participant and sample identifiers, as well as annotated clinical text will be returned.  _Currently, this API only searches against publically available TCGA data and returns the TCGA ID._
 
-**Base URL**
-
-  http://ties-tcga.bridges.psc.edu:8085/api/ties
+The following provides a summary of the available REST resources:
 
 |Resource|URL Endpoint|
 ---|---|
 Query | /query
 Concept | /concept/search
+
+**Base URL**
+
+  http://ties-tcga.bridges.psc.edu:8085/api/ties
 
 # Query Service
 

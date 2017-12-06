@@ -2,7 +2,7 @@
 
 _see [Getting started using the API](https://github.com/dbmi-pitt/TCRN/wiki/Getting-started-with-the-API) before trying to use the API._
 
-This API provides the ability to search using controlled vocabularies (i.e., NCIT) using our local repository for concept searching. It also provides intelligent clinical data searching for reports processed by the [TIES NLP pipeline](http://ties.dbmi.pitt.edu/documentation/for-institutions/system-overview/), the associated unique participant and sample identifiers. Other services will be developed in the future to return the annotated report text.  _Currently, this API only searches against our TCGA public node which contains only the publicly available TCGA data and returns the TCGA ID._
+This API provides the ability to search using controlled vocabularies (i.e., NCIT) using our local repository for concept searching. It also provides intelligent clinical data searching of reports processed by the [TIES NLP pipeline](http://ties.dbmi.pitt.edu/documentation/for-institutions/system-overview/), the associated unique participant and sample identifiers. Other services will be developed in the future to return the annotated report text.  _Currently, this API only searches against our TCGA public node which contains only the publicly available TCGA data and returns the TCGA ID._
 
 The following provides a summary of the available REST resources:
 

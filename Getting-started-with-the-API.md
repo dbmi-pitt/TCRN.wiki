@@ -4,7 +4,7 @@ In order to use the TIES API, you will first need to request an API key.
 
 ### Signing API Requests
 
-Once you have obtained a username/API key, you must sign your request with a [JWT token](https://jwt.io/introduction/).  The API uses a compact JSON Web Token (JWT) to provide access to the API resources. All API requests need to include an `Authorization` header that includes a `Bearer` signature that you create using the request parameters. This is used for simple authorization, since the TCGA data is publically available.  The JWT must contain the following:
+Once you have obtained a username/API key, you must sign your request with a [JWT token](https://jwt.io/introduction/).  The API uses a compact JSON Web Token (JWT) to provide access to the API resources. All API requests need to include an `Authorization` header that includes a `Bearer` signature that you create using the request parameters. This is used for simple authorization, since the TCGA data is publicly available.  The JWT must contain the following:
 
     header =  '{"alg": "HS256",  "typ": "JWT"}'
 

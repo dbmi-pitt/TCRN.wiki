@@ -29,7 +29,7 @@ In TIES, concept searching is the default search type.  One difference between c
 For text searches, reports not containing the search term anywhere in the report will be returned.  In contrast, for concept searches, reports containing the search term in the negated form are returned (such as “No evidence of ...”). For information on the coding of reports, see [Noble tool](http://noble-tools.dbmi.pitt.edu/)
  Also, see [publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712516/).
 
-**End-point:**
+**Endpoint:**
    
   `/query`
 
@@ -82,7 +82,7 @@ This allows searching for concepts using the TIES pre-built terminologies. For i
 * NCI Thesaurus (15.03e) - NCI Thesaurus (NCIt) provides reference terminology for many NCI systems. It covers vocabulary for clinical care, translational and basic research, and public information and administrative activities.
 * NCI Metathesaurus (201502) - NCI Metathesaurus (NCIm) is a wide-ranging biomedical terminology database that covers most terminologies used by NCI for clinical care, translational and basic research, and public information and administrative activities.
 
-**End-point:**
+**Endpoint:**
 
   `/concept/search`
 

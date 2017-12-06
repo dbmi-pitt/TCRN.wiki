@@ -4,9 +4,8 @@ The TIES Cancer Research Network (TCRN) is a federated tissue and data sharing n
 
 Site Map
 * [Developer Information](https://github.com/dbmi-pitt/TCRN/wiki/For-Developer)
-* REST API
     - [Getting started witht the API](https://github.com/dbmi-pitt/TCRN/wiki/Getting-started-with-the-API)
-    - API
+    - [REST API]
 
 [More information on TCRN](https://cancerdatanetwork.org/)
 

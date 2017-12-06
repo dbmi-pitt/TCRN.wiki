@@ -4,7 +4,7 @@ Provides the ability to search using controlled vocabularies, and retrieve assoc
 
 **Base URL**
 
-  ties-tcga.bridges.psc.edu:8085/api/ties
+  http://ties-tcga.bridges.psc.edu:8085/api/ties
 
 |Resource|URL Endpoint|
 ---|---|

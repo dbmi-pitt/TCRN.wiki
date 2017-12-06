@@ -19,7 +19,8 @@ Text searching - only returns reports that contain EXACT matches to the search t
 Concept searching - returns documents that contain the exact search term as well as documents containing synonyms of the search term. Concept searching generally returns more accurate results.
 
 In TIES, concept searching is the default search type.  One difference between concept and text searching is how NOT (negation) searches are treated.
-For text searches, reports not containing the search term anywhere in the report will be returned.  In contrast, for concept searches, reports containing the search term in the negated form are returned (such as “No evidence of ...”).
+For text searches, reports not containing the search term anywhere in the report will be returned.  In contrast, for concept searches, reports containing the search term in the negated form are returned (such as “No evidence of ...”). For information on the coding of reports, see [Noble tool](http://noble-tools.dbmi.pitt.edu/)
+ Also, see [publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712516/).
 
 **Method:**
 

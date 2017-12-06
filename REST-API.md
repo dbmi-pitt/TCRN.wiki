@@ -17,6 +17,7 @@ Concept | /concept/search
 
   http://ties-tcga.bridges.psc.edu:8085/api/ties
 
+---
 # Query Service
 
 Types of Searching in TIES
@@ -74,6 +75,7 @@ application/json
 
     `http://ties-tcga.bridges.psc.edu:8085/api/ties/query?concept=Epithelial ovarian cancer&neg=true`
 
+---
 # Concept Search
 
 This allows searching for concepts using the TIES pre-built terminologies. For instance, the following are available with TIES

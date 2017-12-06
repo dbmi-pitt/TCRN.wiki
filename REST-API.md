@@ -24,6 +24,10 @@ In TIES, concept searching is the default search type.  One difference between c
 For text searches, reports not containing the search term anywhere in the report will be returned.  In contrast, for concept searches, reports containing the search term in the negated form are returned (such as “No evidence of ...”). For information on the coding of reports, see [Noble tool](http://noble-tools.dbmi.pitt.edu/)
  Also, see [publication](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4712516/).
 
+**End-point:**
+   
+  `/query`
+
 **Method:**
 
   `GET`
@@ -50,9 +54,9 @@ _must include either one of these parameters_
 application/json
 ```
 {
-    "href": "url to document",
-    "id": 123456,
-    "patientId": 4566546
+    "href": "url to document",   // URL location to retrieve the annotated document
+    "id": 123456,                // Document ID
+    "patientId": 4566546         // Patient ID
 }
 ```
 
@@ -65,3 +69,45 @@ application/json
 * Performs a concept search within the coded document using NEGATION for Epithelial ovarian cancer (CUI C0677886)
 
     `http://ties-tcga.bridges.psc.edu:8085/api/ties/query?concept=Epithelial ovarian cancer&neg=true`
+
+# Concept Search
+
+This allows searching for concepts using the TIES pre-built terminologies. For instance, the following are available with TIES
+* NCI Thesaurus (15.03e) - NCI Thesaurus (NCIt) provides reference terminology for many NCI systems. It covers vocabulary for clinical care, translational and basic research, and public information and administrative activities.
+* NCI Metathesaurus (201502) - NCI Metathesaurus (NCIm) is a wide-ranging biomedical terminology database that covers most terminologies used by NCI for clinical care, translational and basic research, and public information and administrative activities.
+
+**End-point:**
+
+  `/concept/search`
+
+**Method:**
+
+  `GET`
+  
+**Parameters:**
+
+**Required**
+_must include either one of these parameters_
+
+|Param | type | desc|
+---|---|---|
+`term`|string| search term
+`cui`|string| NCIT concept code (i.e., CUI)
+
+**Response:**
+
+application/json
+```
+{
+  "concepts" : "Brain, brain, Brains, Brain structure (body structure), Brain structure, Encephalon, Encephalons",
+  "term" : "brain",
+  "cui" : "C0006104",
+  "cn" : "Brains",
+  "def" : "Subdivision of neuraxis that consists of neural tissue (which is organized into gray matter and white matter) and the cerebral ventricular system (cavity of organ part); it is embryologically derived from the rostral part of the neural tube; together with the spinal cord, the brain constitutes the organ neuraxis. Examples: There is only one brain."
+} 
+```
+
+**Usage:**
+* Concept search using an NCIT CUI
+
+`http://ties-tcga.bridges.psc.edu:8085/api/ties/concepts/search?cui=C0025202`

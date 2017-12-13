@@ -44,7 +44,7 @@ _must include either one of these parameters_
 
 |Param | type | desc|
 ---|---|---|
-`term`|string|free text search using non-encoded term
+`text`|string|free text search using non-encoded term
 `concept`|string|term search which is encoded into its related NCIT concept code (i.e., CUI)
 
 **Optional**

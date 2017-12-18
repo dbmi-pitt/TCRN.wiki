@@ -58,22 +58,22 @@ _must include either one of these parameters_
 
 application/json
 ```
-{
-   "total": 10,
-   "criteria": "concept=breast&limit=10&neg=false",
-   "results": [
-       {
-           "patientId": "131297",
-           "documentId": "165034"
-       },
-       {
-           "patientId": "131288",
-           "documentId": "164888"
-       },
-       {
-           "patientId": "131099",
-           "documentId": "163989"
-       }
+ {
+    "total": 29,
+    "criteria": "concept=%27adenosquamous%20carcinoma%27",
+    "results": [
+        {
+            "patientId": "TCGA-05-4250",     // TCGA-ID
+            "documentId": "4622744"          // document ID containing concept
+        },
+        {
+            "patientId": "TCGA-BG-A0MK",
+            "documentId": "4063320"
+        },
+        {
+            "patientId": "TCGA-HM-A6W2",
+            "documentId": "4624265"
+        }
     ]
 }
 ```

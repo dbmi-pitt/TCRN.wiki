@@ -59,9 +59,22 @@ _must include either one of these parameters_
 application/json
 ```
 {
-    "href": "url to document",   // URL location to retrieve the annotated document
-    "id": 123456,                // Document ID
-    "patientId": 4566546         // Patient ID
+   "total": 10,
+   "criteria": "concept=breast&limit=10&neg=false",
+   "results": [
+       {
+           "patientId": "131297",
+           "documentId": "165034"
+       },
+       {
+           "patientId": "131288",
+           "documentId": "164888"
+       },
+       {
+           "patientId": "131099",
+           "documentId": "163989"
+       }
+    ]
 }
 ```
 

@@ -1,6 +1,6 @@
 ### API key
 In order to use the TIES API, you will first need to request an API key. 
-[Request a key](http://ties.dbmi.pitt.edu/support/contact/)
+[Request a key](http://ties.dbmi.pitt.edu/request-an-api-license/)
 
 ### Signing API Requests
 

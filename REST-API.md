@@ -1,5 +1,7 @@
 # TIES REST API
 
+_**** Disclaimer:  This is an Alpha version of the API and is subject to changes.**_
+
 _see [Getting started using the API](https://github.com/dbmi-pitt/TCRN/wiki/Getting-started-with-the-API) before trying to use the API._
 
 This API provides the ability to search using controlled vocabularies (i.e., NCIT) using our local repository for concept searching. It also provides intelligent clinical data searching of reports processed by the [TIES NLP pipeline](http://ties.dbmi.pitt.edu/documentation/for-institutions/system-overview/), the associated unique participant and sample identifiers are returned. Other services will be developed in the future to return the annotated report text.

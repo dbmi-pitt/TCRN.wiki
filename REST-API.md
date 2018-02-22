@@ -12,8 +12,9 @@ The following provides a summary of the available REST resources:
 
 |Resource|URL Endpoint|
 ---|---|
-Query | /query
-Concept | /concept/search
+[Query](https://github.com/dbmi-pitt/TCRN/wiki/REST-API/_edit#query-service) | /query
+[Concept](https://github.com/dbmi-pitt/TCRN/wiki/REST-API/_edit#concept-search) | /concept/search
+[Document](https://github.com/dbmi-pitt/TCRN/wiki/REST-API/_edit#document-search) | /documents
 
 **Base URL**
 
@@ -132,3 +133,85 @@ application/json
 * Concept search using an NCIT CUI
 
 `http://ties-tcga.bridges.psc.edu:8085/api/ties/concepts/search?cui=C0025202`
+
+---
+# Document Search
+
+**Endpoint:**
+   
+  `/documents/<document_id>`
+
+**Description
+This endpoint will accept a document id and return the matching pathology report and associated medical concept annotations in a JSON format.
+
+**Method:**
+
+  `GET`
+
+**Parameters:**
+
+|Param | type | desc|
+---|---|---|
+`document id`|numeric| internal document id; this id is returned from query search
+
+**Response:**
+
+application/json
+```
+{
+  "href" : "http://ties-tcga.bridges.psc.edu:8085/api/ties/documents/164823",
+  "id" : 164823,
+  "text" : "[Report de-identified by TIES]... No evidence of Carcinomatous Component Present.",
+  "conceptSet" :"NC1707292\n … NC1707292\n",
+  "highlightText" : "<?xml type=\"CoreConcept\" <Concept cui=\"C13g\" term=\"Carcinomatous Component Present\" tui=\"T033\" />\r\n  </Annotation>\r\n  <Annotation type=\"Sentence\" startOffset=\"0\" endOffset=\"31\" />\r\n</Annotations>\r\n\r\n"
+}
+```
+**Usage:**
+
+http://ties-tcga.bridges.psc.edu:8085/api/ties/documents/4626086
+
+
+***
+
+**Endpoint:**
+   
+  `/documents/list`
+
+**Description
+This endpoint will accept a list of Medical Record Number(the patient_id in tcga data) and return the matching pathology report and associated medical concept annotations in a JSON format.
+
+**Method:**
+
+  `POST`
+
+**Request Body:**
+
+application/json
+
+```
+{"patientIds":
+   ["TCGA-A8-A07B",
+   "TCGA-A3-E629"]
+}
+```
+
+**Response:**
+
+application/json
+```
+"number of patient": 2,
+    "results": [
+        {
+            "patientId": "TCGA-A8-A07B",
+            "total": "1",
+            "docs": [
+                {
+                    "herf": "http://ties-tcga.bridges.psc.edu:8085/api/ties/documents/4625178",
+                    "id": "4625178",
+                    "conceptSet": "AC0205617\nAC0375111\nAC1134719\nAC1301886\n",
+                    "text": "[Report de-identified by TIES]\nDiagnosis:\nPoorly differentiated invasive ductal carcinoma (tumor diameter: 3.0cm).\n\n\nConcluding tumor classification: NOS, G  pT2LOVORO.",
+                    "highlightText": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<Annotations>\r\n  <Annotation type=\"CoreConcept\" startOffset=\"42\" endOffset=\"63\">\r\n    <Concept cui=\"C0205617\" cn=\"Poorly Differentiated\" sty=\"Qualitative Concept\" term=\"Poorly differentiated\" tui=\"T080\" />\r\n  </Annotation>\r\n  <Annotation type=\"Sentence\" startOffset=\"31\" endOffset=\"114\" />\r\n  <Annotation type=\"Sentence\" startOffset=\"117\" endOffset=\"168\" />\r\n  <Annotation type=\"CoreConcept\" startOffset=\"91\" endOffset=\"96\">\r\n    <Concept cui=\"C0375111\" cn=\"Neoplasm of unspecified nature, site unspecified\" sty=\"Neoplastic Process\" term=\"tumor\" tui=\"T191\" />\r\n  </Annotation>\r\n  <Annotation type=\"CoreConcept\" startOffset=\"64\" endOffset=\"89\">\r\n    <Concept cui=\"C1134719\" cn=\"Invasive Ductal Carcinoma of Breast\" sty=\"Neoplastic Process\" term=\"invasive ductal carcinoma\" tui=\"T191\" />\r\n  </Annotation>\r\n  <Annotation type=\"CoreConcept\" startOffset=\"97\" endOffset=\"105\">\r\n    <Concept cui=\"C1301886\" cn=\"Diameter (qualifier value)\" sty=\"Quantitative Concept\" term=\"diameter\" tui=\"T081\" />\r\n  </Annotation>\r\n</Annotations>\r\n\r\n"
+                }
+            ]
+}
+```

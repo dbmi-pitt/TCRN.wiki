@@ -22,7 +22,7 @@ The following provides a summary of the available REST resources:
 
 **Header requirements (example curl)
 
- -H 'authorization: Bearer [YOUR AUTHORIZATION TOKEN]' \
+ -H 'authorization: Bearer [YOUR AUTHORIZATION TOKEN](http://ties.dbmi.pitt.edu/request-an-api-license/)' \
  -H 'content-type: application/json' 
 
 ---

@@ -20,6 +20,11 @@ The following provides a summary of the available REST resources:
 
   http://ties-tcga.bridges.psc.edu:8085/api/ties
 
+**Header requirements (example curl)
+
+ -H 'authorization: Bearer [YOUR AUTHORIZATION TOKEN]' \
+ -H 'content-type: application/json' 
+
 ---
 # Query Service
 
@@ -130,11 +135,12 @@ application/json
 ```
 
 **Usage:**
-* Concept search using an NCIT CUI
+* by Concept using an NCIT CUI
 
 `http://ties-tcga.bridges.psc.edu:8085/api/ties/concepts/search?cui=C0025202`
 
-* Term search
+* by Term
+
 `http://ties-tcga.bridges.psc.edu:8085/api/ties/concepts/search?term=fibroma`
 
 ---
@@ -171,7 +177,7 @@ application/json
 ```
 **Usage:**
 
-http://ties-tcga.bridges.psc.edu:8085/api/ties/documents/4626086
+`http://ties-tcga.bridges.psc.edu:8085/api/ties/documents/4626086`
 
 
 ***

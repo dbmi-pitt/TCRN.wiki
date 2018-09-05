@@ -134,6 +134,9 @@ application/json
 
 `http://ties-tcga.bridges.psc.edu:8085/api/ties/concepts/search?cui=C0025202`
 
+* Term search
+`http://ties-tcga.bridges.psc.edu:8085/api/ties/concepts/search?term=fibroma`
+
 ---
 # Document Search
 

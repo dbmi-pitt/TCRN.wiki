@@ -12,6 +12,6 @@ The TIES Cancer Research Network (TCRN) is a federated tissue and data sharing n
 
 ***
 
-[More information on TCRN](https://cancerdatanetwork.org/)
+[More information on TCRN](http://ties.dbmi.pitt.edu/tcrn-2/)
 
 [For the information on the TIES Software](http://ties.dbmi.pitt.edu/)
